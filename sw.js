@@ -1,7 +1,7 @@
 // Service worker: app-shell caching for offline play.
 // Cache-first for our own static files; network-first for everything else,
 // with a cached fallback. Imported sprites live in IndexedDB, not here.
-const CACHE = 'sanctuary-v3.11.1-1796864899316';
+const CACHE = 'sanctuary-v3.12.0-1796867448450';
 const SHELL = ['./', './index.html', './main.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
